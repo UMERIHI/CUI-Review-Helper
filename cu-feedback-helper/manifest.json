@@ -2,11 +2,8 @@
   "manifest_version": 3,
   "name": "CU Feedback Helper",
   "version": "1.0",
-  "description": "Auto-fill teacher or course feedback on CUOnline.",
-  "permissions": ["activeTab"],
-  "host_permissions": [
-    "https://lhr-sis.comsats.edu.pk/*"
-  ],
+  "description": "Fills COMSATS CUOnline feedback surveys with 5-star ratings and a short comment, then asks before you submit.",
+  "homepage_url": "https://github.com/UMERIHI/CUI-Review-Helper",
   "content_scripts": [
     {
       "matches": ["https://lhr-sis.comsats.edu.pk/Feedback/Survey/*"],
@@ -18,15 +15,15 @@
     "default_title": "CU Feedback Helper",
     "default_popup": "popup.html",
     "default_icon": {
-      "16": "icons/icon.png",
-      "48": "icons/icon.png",
-      "128": "icons/icon.png"
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
     }
   },
   "icons": {
-    "16": "icons/icon.png",
-    "48": "icons/icon.png",
-    "128": "icons/icon.png"
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
   },
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self';"
