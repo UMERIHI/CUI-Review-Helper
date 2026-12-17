@@ -6,7 +6,20 @@ Current version: **1.0**. Download it from the [latest release](https://github.c
 
 ## Install in Chrome
 
-CU Feedback Helper is not listed on the Chrome Web Store. You add it by loading the release zip in developer mode. The same steps are in [INSTALL.md](INSTALL.md).
+CU Feedback Helper is not listed on the Chrome Web Store. The same steps are in [INSTALL.md](INSTALL.md). Chrome cannot install an extension with no clicks. The helper does the preparation, and you do the last three clicks.
+
+### Easy install
+
+1. Download [CU-Feedback-Helper-Installer-v1.0.zip](https://github.com/UMERIHI/CUI-Review-Helper/releases/latest) from the latest release and unzip it.
+2. Windows: double-click `install-windows.bat`. Mac: double-click `install-mac.command`. If macOS blocks it, right-click the file, choose **Open**, then **Open**.
+3. Follow the picture guide and the installer window: turn on **Developer mode** (top right), click **Load unpacked** (top left), then paste the folder path and select that folder.
+4. Pin **CU Feedback Helper** from the puzzle-piece menu.
+
+The files are copied to `%LOCALAPPDATA%\CU-Feedback-Helper` on Windows, or `~/Applications/CU-Feedback-Helper` on Mac. Run the installer again to replace that folder when you update, then click **Reload** on the extension.
+
+### Install by hand
+
+Use this for `cu-feedback-helper-v1.0.zip`, or for Edge and Brave. Open `edge://extensions` or `brave://extensions` and use the same clicks.
 
 1. Download the zip from the [latest release](https://github.com/UMERIHI/CUI-Review-Helper/releases/latest). On that page, open **Assets** and download `cu-feedback-helper-v1.0.zip`.
 2. Unzip it. You need the folder that contains `manifest.json`, not the zip file itself.
@@ -20,13 +33,11 @@ CU Feedback Helper is not listed on the Chrome Web Store. You add it by loading 
 
 Chrome may warn that developer mode extensions are not from the Chrome Web Store. That warning is expected for this install.
 
-The same steps work in Microsoft Edge and Brave. Open `edge://extensions` in Edge, or `brave://extensions` in Brave, turn on Developer mode, click **Load unpacked**, and select the same folder.
-
 ### Update to a new version
 
-1. Download the new zip from the [latest release](https://github.com/UMERIHI/CUI-Review-Helper/releases/latest) and unzip it.
-2. If you replaced the files in the same folder you loaded before, open `chrome://extensions` and click the reload icon on **CU Feedback Helper**.
-3. If you unzipped into a new folder, click **Remove** on the old extension, then click **Load unpacked** and select the new folder (the one with `manifest.json`).
+1. Download the new installer zip from the [latest release](https://github.com/UMERIHI/CUI-Review-Helper/releases/latest), unzip it, and run `install-windows.bat` or `install-mac.command` again.
+2. Open `chrome://extensions` and click the reload icon on **CU Feedback Helper**.
+3. If you installed by hand, unzip the new `cu-feedback-helper-v1.0.zip` over the same folder and click reload. If the folder path changed, click **Remove**, then **Load unpacked**, and select the folder that contains `manifest.json`.
 
 ### Remove it
 
